@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 gem 'devise', '~> 4.9'
-gem 'activeadmin', '~> 3.4.0'
+gem 'activeadmin', '~> 3.5.0'
 gem 'sprockets-rails'
 gem 'sassc-rails'
 
